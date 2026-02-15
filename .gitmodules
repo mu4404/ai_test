@@ -1,6 +1,0 @@
-[submodule "backend"]
-	path = backend
-	url = https://github.com/Sync-up-project/backend.git
-[submodule "frontend"]
-	path = frontend
-	url = https://github.com/Sync-up-project/frontend.git

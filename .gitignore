@@ -1,30 +1,37 @@
-# Environment variables
-.env
-.env.local
-.env.*.local
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
 
-# Dependencies
+# Node
 node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# Environment files
+.env
+.env.*
+!.env.example
 
 # Build outputs
 dist/
 build/
+coverage/
+*.tsbuildinfo
+
+# Next.js
 .next/
 out/
+.vercel/
 
-# Logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+# Nest / tooling caches
+.cache/
+*.pid
+*.seed
 
-# OS
-.DS_Store
-Thumbs.db
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
+# Prisma (local dev)
+*.db
+*.db-journal
 

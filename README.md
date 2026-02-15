@@ -82,3 +82,7 @@ nano .env
 - **Frontend**: `NEXT_PUBLIC_API_URL`
 
 > ⚠️ `.env` 파일은 민감한 정보를 포함하므로 Git에 커밋하지 않습니다. `.env.example` 파일을 참고하세요.
+
+### 프리즈마 접속 명령어
+
+npx prisma studio --port 5555 --browser none
